@@ -1,10 +1,10 @@
 #!/bin/sh
 # Refresh the canonical names used by the backend's Tzdata library.
 set -eu
-version=${1:-2026c}
+version=${1:-2026d}
 case "$version" in
   [0-9][0-9][0-9][0-9][a-z]) ;;
-  *) echo 'Usage: sh scripts/update-timezones.sh [IANA release, e.g. 2026c]' >&2; exit 2 ;;
+  *) echo 'Usage: sh scripts/update-timezones.sh [IANA release, e.g. 2026d]' >&2; exit 2 ;;
 esac
 repo_dir=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 temp_dir=$(mktemp -d)
