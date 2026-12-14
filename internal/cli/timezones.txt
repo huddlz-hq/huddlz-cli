@@ -1,5 +1,5 @@
-# Canonical Zone names from IANA tzdata 2026c (public domain).
-# Source: https://data.iana.org/time-zones/releases/tzdata2026c.tar.gz
+# Canonical Zone names from IANA tzdata 2026d (public domain).
+# Source: https://data.iana.org/time-zones/releases/tzdata2026d.tar.gz
 # Regenerate: sh scripts/update-timezones.sh <release>
 Africa/Abidjan
 Africa/Algiers
@@ -242,6 +242,8 @@ Australia/Lord_Howe
 Australia/Melbourne
 Australia/Perth
 Australia/Sydney
+CST6CDT
+EST5EDT
 Etc/GMT
 Etc/GMT+1
 Etc/GMT+10
@@ -311,6 +313,8 @@ Europe/Zurich
 Indian/Chagos
 Indian/Maldives
 Indian/Mauritius
+MST7MDT
+PST8PDT
 Pacific/Apia
 Pacific/Auckland
 Pacific/Bougainville

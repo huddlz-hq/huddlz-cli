@@ -98,10 +98,10 @@ Address lookup remains planned.
 
 ## Development
 
-Requires Go 1.27.4 or later. The CLI uses pflag for option parsing and Godog for
+Requires Go 1.27.5 or later. The CLI uses pflag for option parsing and Godog for
 acceptance tests. Canonical IANA timezone names are bundled in the executable;
 calendar calculations remain on the server. The name list matches IANA tzdata
-2026c and can be refreshed with `sh scripts/update-timezones.sh <release>` when
+2026d and can be refreshed with `sh scripts/update-timezones.sh <release>` when
 the backend adopts a newer release. The script requires curl, tar, awk, and sort.
 
 ```sh
